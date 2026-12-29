@@ -43,7 +43,7 @@ export const sendEmail = async (formData: FormData) => {
   try {
     const info = await transporter.sendMail({
       from: `"Kontaktformular" <hello@katharina-harrer.de>`, 
-      to: "hello@katharina-harrer.de",
+      to: process.env.EMAIL_USER,
       replyTo: senderEmail,
       subject: "Neue Nachricht vom Kontaktformular",
       text: `Nachricht von: ${senderName}\n\n${message}`,
