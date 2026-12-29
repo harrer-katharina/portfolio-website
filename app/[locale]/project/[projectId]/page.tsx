@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef, useEffect } from "react";
+import { useRef, useEffect, use } from "react";
 import { notFound } from "next/navigation";
 import Lenis from "@studio-freight/lenis";
 import { useScroll } from "framer-motion";
@@ -13,7 +13,8 @@ import ProjectDetailText from "@/components/project-detail-text";
 import DetailCard from "@/components/project-detail-card";
 import PrevNextNav from "@/components/prev-next-navigation";
 
-const ProjectDetail = ({ params }: { params: { projectId: string } }) => {
+const ProjectDetail = (props: { params: Promise<{ projectId: string }> }) => {
+  const params = use(props.params);
   const { theme } = useTheme();
   const t = useTranslations("Projects");
   const data = getProjectsData(theme, t);
