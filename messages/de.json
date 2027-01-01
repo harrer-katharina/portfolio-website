@@ -8,14 +8,14 @@
   },
   "Intro": {
     "introduction": "Hi, ich bin",
-    "job": "UX Design & Web Development",
+    "job": "UI/UX Design & Development",
     "description": "Mit Design und Code erwecke ich digitale Erlebnisse zum Leben – intuitiv, ästhetisch und nutzerzentriert.",
     "cta": "Kontakt"
   },
   "About": {
     "title": "Über mich",
     "description": "Während meines Bachelorstudiums in Medieninformatik an der TH Nürnberg konnte ich fundierte Kenntnisse in Informatik und digitalen Medien erwerben. Nach dem Abschluss wollte ich mich stärker in Richtung Webentwicklung weiterbilden, weshalb ich mich für den Masterstudiengang Interactive Technologies mit dem Schwerpunkt Mobile an der FH St. Pölten entschieden habe. Mein Fokus liegt darauf, die Benutzererfahrung zu verstehen und in benutzerzentrierte Designs umzusetzen.",
-    "hobbies": "In meiner Freizeit setze ich mich mit Nachhaltigkeit auseinander und probiere gerne neue vegane Rezepte aus. Am liebsten bin ich draußen unterwegs – beim Joggen, Wandern in den Bergen, auf dem Rennrad oder beim Bikepacking, um neue Orte und Länder zu entdecken. So habe ich im letzten Jahr etwa die Strecke von Roth nach Budapest mit dem Rad zurückgelegt und zudem Dänemark und Schweden erkundet. Als Halbmarathonläuferin behalte ich auch auf längeren Strecken das Ziel im Blick – ob beim Sport oder in meinen Projekten."
+    "hobbies": "In meiner Freizeit setze ich mich mit Nachhaltigkeit auseinander und probiere gerne neue vegane Rezepte aus. Am liebsten bin ich draußen unterwegs – beim Joggen, Wandern in den Bergen, auf dem Rennrad oder beim Bikepacking, um neue Orte und Länder zu entdecken. So haben mich meine Radreisen bereits von Roth nach Budapest und von Roth nach Montpellier geführt. Auch Dänemark und Schweden habe ich mit dem Rad erkundet. Als Halbmarathonläuferin behalte ich auch auf längeren Strecken das Ziel im Blick – ob beim Sport oder in meinen Projekten."
   },
   "Projects": {
     "title": "Meine Projekte",
@@ -690,10 +690,12 @@
       "cta": "Erfahre mehr über meine Masterarbeit"
     },
     "job3": {
-      "title": "IT-Ingenieurin",
+      "title": "Senior Professional System-Engineer",
       "location": "Bundesagentur für Arbeit, Nürnberg",
       "date": "seit 02/2026",
-      "description": []
+      "description": [
+        "UI-/UX-Design, Barrierefreiheit und App-Entwicklung im App-Team."
+      ]
     }
   },
   "Skills": {

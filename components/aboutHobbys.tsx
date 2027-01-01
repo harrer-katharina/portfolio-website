@@ -15,10 +15,10 @@ export default function About() {
 
   const hobbyImages = [
     "/hobby/dolomites-south-tyrol.webp",
+    "/hobby/roadbike.webp",
     "/hobby/hungary-budapest.webp",
-    "/hobby/goeteborg-sweden.webp",
-    "/hobby/vienna-austria.webp",
     "/hobby/hiking-karersee-latemar.webp",
+    "/hobby/montpellier.webp",
     "/hobby/sunrise-ride.webp",
   ];
   return (

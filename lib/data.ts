@@ -141,7 +141,7 @@ export const getExperiencesData = (t: (key: string) => string) => {
       title: t("job3.title"),
       location: t("job3.location"),
       link: "https://www.arbeitsagentur.de/",
-      description: [],
+      description: [t("job3.description.0")],
       icon: "/experience/ba-logo.png",
       date: t("job3.date"),
     },
@@ -936,6 +936,8 @@ export const getProjectsData = (theme: string, t: (key: string) => string) => {
 
 export const skillsData = [
   "Figma",
+  "Axure RP",
+  "Kotlin",
   "HTML",
   "CSS",
   "Tailwind CSS",
